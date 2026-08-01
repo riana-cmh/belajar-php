@@ -1,0 +1,9 @@
+# Mengabaikan folder pengaturan VS Code
+.vscode/
+
+# Mengabaikan file sampah sistem operasi Windows
+Thumbs.db
+desktop.ini
+
+# Mengabaikan file konfigurasi database/rahasia (jika ada)
+.env
