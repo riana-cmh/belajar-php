@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>Pertemuan Pertama PHP</title>
+    <title>Pertemuan Pertama PHP BERSAMA IBU RIANA</title>
 
     <!-- Menghubungkan CSS -->
     <link rel="stylesheet" href="style.css">
